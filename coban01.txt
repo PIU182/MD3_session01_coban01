@@ -1,0 +1,11 @@
+1. Client
+Gửi Request đến GET /products.
+HTTP Method: GET.
+2. Server
+Spring Boot nhận Request.
+Xử lý và lấy danh sách sản phẩm từ bộ nhớ RAM.
+3. Database
+Tạm thời giả lập Database bằng RAM.
+Lưu danh sách sản phẩm.
+4. Response
+Server trả dữ liệu về Client dưới dạng JSON.
